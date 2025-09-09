@@ -24,7 +24,7 @@ function HeroSection () {
                 </div>
             </div>
 
-            <div className="absolute bottom-8 left-1/2 flex flex-col items-center  mx-auto ">
+            <div className="absolute bottom-8 flex flex-col items-center  mx-auto justify-center ">
                 <span className="text-sm md:text-2xl mb-2">Scroll</span>
                 <ArrowDown className="h-5 w-5 text-blue-700"/>
             </div>
