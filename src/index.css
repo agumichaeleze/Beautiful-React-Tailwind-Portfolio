@@ -1,0 +1,24 @@
+/* @import "tailwindcss" */
+
+
+
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-background: 210 40% 98%;
+    --color-foreground: 222 47% 11%;
+  }
+
+  .dark {
+    --color-background: 222 47% 8%;
+    --color-foreground: 210 40% 98%;
+  }
+}
+#root{
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0;
+    text-align: center;
+}
+
